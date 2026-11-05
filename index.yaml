@@ -2,8 +2,25 @@ apiVersion: v1
 entries:
   deepinspect:
   - apiVersion: v2
+    appVersion: v0.13.0
+    created: "2026-11-05T04:56:30.724015451Z"
+    description: DeepInspect AI Governance Platform — full-stack umbrella chart
+    digest: ae1ac723a9878423cec384da0dae601cf69cdaeab4b38b3b1ce4dc979677b3b2
+    keywords:
+    - ai
+    - gateway
+    - security
+    - multi-tenant
+    maintainers:
+    - name: DeepInspect Team
+    name: deepinspect
+    type: application
+    urls:
+    - https://deepinspectteam.github.io/charts/deepinspect-0.13.0.tgz
+    version: 0.13.0
+  - apiVersion: v2
     appVersion: v0.12.9
-    created: "2026-10-29T22:23:46.038720157Z"
+    created: "2026-11-05T04:56:30.721722459Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: a7b31a09b41ecf855af4a3bef7504ba6c206537aabee37a15911685928441d66
     keywords:
@@ -20,7 +37,7 @@ entries:
     version: 0.12.9
   - apiVersion: v2
     appVersion: v0.12.8
-    created: "2026-10-29T22:23:46.0356711Z"
+    created: "2026-11-05T04:56:30.720180452Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 21699aeb97422e6800ddd2e498619a7e73ef5964c6eefef8b053e71b15465b8e
     keywords:
@@ -37,7 +54,7 @@ entries:
     version: 0.12.8
   - apiVersion: v2
     appVersion: v0.12.7
-    created: "2026-10-29T22:23:46.029592076Z"
+    created: "2026-11-05T04:56:30.718574306Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 9038d75ba83f2b96c885af1facb3b51878822fe11558bc4cee33863eaeda3ac6
     keywords:
@@ -54,7 +71,7 @@ entries:
     version: 0.12.7
   - apiVersion: v2
     appVersion: v0.12.6
-    created: "2026-10-29T22:23:46.024652209Z"
+    created: "2026-11-05T04:56:30.716917055Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 51831811a8f6dadca7b426663785a0f74f5db77c0fb80417bd801f535ccc6bf4
     keywords:
@@ -71,7 +88,7 @@ entries:
     version: 0.12.6
   - apiVersion: v2
     appVersion: v0.12.5
-    created: "2026-10-29T22:23:46.022108401Z"
+    created: "2026-11-05T04:56:30.713239869Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 5d0cc8144ab3cd641d63a30421483c30bc5c243b089eb62e5ca1d266c4856a9e
     keywords:
@@ -88,7 +105,7 @@ entries:
     version: 0.12.5
   - apiVersion: v2
     appVersion: v0.12.4
-    created: "2026-10-29T22:23:46.019453178Z"
+    created: "2026-11-05T04:56:30.71146547Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 9c6d042e10de65faa4a79d88753070dd2db4b6a196d8e0e64b95c2586d8abab7
     keywords:
@@ -105,7 +122,7 @@ entries:
     version: 0.12.4
   - apiVersion: v2
     appVersion: v0.12.3
-    created: "2026-10-29T22:23:46.016811736Z"
+    created: "2026-11-05T04:56:30.70975485Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 7469224c22433606081d9f62347294a28c596a659b8c3902fb4d9189fc9fcfbf
     keywords:
@@ -122,7 +139,7 @@ entries:
     version: 0.12.3
   - apiVersion: v2
     appVersion: v0.12.2
-    created: "2026-10-29T22:23:46.012847424Z"
+    created: "2026-11-05T04:56:30.708193497Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 262cefc3b9a11e750758b4fd61f98e90cbf965530f20bcb9871ad424651d8da3
     keywords:
@@ -139,7 +156,7 @@ entries:
     version: 0.12.2
   - apiVersion: v2
     appVersion: v0.12.1
-    created: "2026-10-29T22:23:46.009133102Z"
+    created: "2026-11-05T04:56:30.706525636Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 0ccd467bc9924c1d248109ddaf11d23d8d96dbe509e7a620f5de8ef9867b4405
     keywords:
@@ -156,7 +173,7 @@ entries:
     version: 0.12.1
   - apiVersion: v2
     appVersion: v0.12.0
-    created: "2026-10-29T22:23:46.005716712Z"
+    created: "2026-11-05T04:56:30.702721334Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 50ae0c87d29bfa730410d802f66ab153f2961eddbb0c7946115de1d45f7e5d1b
     keywords:
@@ -173,7 +190,7 @@ entries:
     version: 0.12.0
   - apiVersion: v2
     appVersion: v0.11.9
-    created: "2026-10-29T22:23:45.998818143Z"
+    created: "2026-11-05T04:56:30.701217678Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 2fcdb8ea04e98a83fb728df556419b52e82446fa579af4f404bf6c665bf7ac20
     keywords:
@@ -190,7 +207,7 @@ entries:
     version: 0.11.9
   - apiVersion: v2
     appVersion: v0.11.8
-    created: "2026-10-29T22:23:45.996266504Z"
+    created: "2026-11-05T04:56:30.699684448Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 1591124f6cc9f45c006e758ca65fd197927d43c60c196c4e5159e932d329e936
     keywords:
@@ -207,7 +224,7 @@ entries:
     version: 0.11.8
   - apiVersion: v2
     appVersion: v0.11.7
-    created: "2026-10-29T22:23:45.993551883Z"
+    created: "2026-11-05T04:56:30.698177556Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 2897560a0b1ce80c31dd0b047193ab0c911e8716ad5114590d6905101f0c778e
     keywords:
@@ -224,7 +241,7 @@ entries:
     version: 0.11.7
   - apiVersion: v2
     appVersion: v0.11.6
-    created: "2026-10-29T22:23:45.990550687Z"
+    created: "2026-11-05T04:56:30.696276153Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 7f021bc85dd9b7200aff9d938113703a041d4ffe951ee9ae95087b381e8ce206
     keywords:
@@ -241,7 +258,7 @@ entries:
     version: 0.11.6
   - apiVersion: v2
     appVersion: v0.11.5
-    created: "2026-10-29T22:23:45.987904428Z"
+    created: "2026-11-05T04:56:30.692647177Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 4e5be92263fdd7292e66323ead6bea572ed83d12bf6fbd5971295a08cb1f1b88
     keywords:
@@ -258,7 +275,7 @@ entries:
     version: 0.11.5
   - apiVersion: v2
     appVersion: v0.11.3
-    created: "2026-10-29T22:23:45.985073204Z"
+    created: "2026-11-05T04:56:30.691134244Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 14a59c3b673dae03e00bf36c1bbf9bcdee65bc90b1500f187844b0c302160c5c
     keywords:
@@ -275,7 +292,7 @@ entries:
     version: 0.11.3
   - apiVersion: v2
     appVersion: v0.11.1
-    created: "2026-10-29T22:23:45.981641301Z"
+    created: "2026-11-05T04:56:30.689668409Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: a821fb1bb6972bdecba792150efe24131b88a77b45a02fc9944448f15e9bc2aa
     keywords:
@@ -292,7 +309,7 @@ entries:
     version: 0.11.1
   - apiVersion: v2
     appVersion: v0.11.0
-    created: "2026-10-29T22:23:45.977551363Z"
+    created: "2026-11-05T04:56:30.688197735Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 055cfed25a8840a93180c9ea24f217f06a6afbcc67536939b6daac3bb16c6bd0
     keywords:
@@ -309,7 +326,7 @@ entries:
     version: 0.11.0
   - apiVersion: v2
     appVersion: v0.10.9
-    created: "2026-10-29T22:23:45.971597734Z"
+    created: "2026-11-05T04:56:30.686476214Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: bd813e472f1abb45713a6cfc74a2d3a0d096995828487d8d6d8702aa3bf8883e
     keywords:
@@ -326,7 +343,7 @@ entries:
     version: 0.10.9
   - apiVersion: v2
     appVersion: v0.10.8
-    created: "2026-10-29T22:23:45.968162135Z"
+    created: "2026-11-05T04:56:30.682954067Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 94e4b62ab926792d1c03fc858cd8c68aa0b55797435cb81cf26f701fae810096
     keywords:
@@ -343,7 +360,7 @@ entries:
     version: 0.10.8
   - apiVersion: v2
     appVersion: v0.10.7
-    created: "2026-10-29T22:23:45.96577579Z"
+    created: "2026-11-05T04:56:30.681477662Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: b23fa78545551169248d77aa4aaa82a94045b407727f5856684a0fcc3a56b234
     keywords:
@@ -360,7 +377,7 @@ entries:
     version: 0.10.7
   - apiVersion: v2
     appVersion: v0.10.6
-    created: "2026-10-29T22:23:45.963517135Z"
+    created: "2026-11-05T04:56:30.679953599Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 830e890f7e387ef697461cde3d97809b260bed9b09f2cb2c99361a9b2ca7ed9e
     keywords:
@@ -377,7 +394,7 @@ entries:
     version: 0.10.6
   - apiVersion: v2
     appVersion: v0.10.2
-    created: "2026-10-29T22:23:45.960997533Z"
+    created: "2026-11-05T04:56:30.678497822Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 75c757343b663467f30bbf25806e0718634c4040440d8f5af25f2d27e382210f
     keywords:
@@ -394,7 +411,7 @@ entries:
     version: 0.10.2
   - apiVersion: v2
     appVersion: v0.10.1
-    created: "2026-10-29T22:23:45.954727776Z"
+    created: "2026-11-05T04:56:30.676919808Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: aa6a91ce27a72bb734bc32ec59038d188ed3777fbd9a83050e1f0d5ea0d0be48
     keywords:
@@ -411,7 +428,7 @@ entries:
     version: 0.10.1
   - apiVersion: v2
     appVersion: v0.10.0
-    created: "2026-10-29T22:23:45.947182359Z"
+    created: "2026-11-05T04:56:30.674162631Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 7bdcea2b6976e1a41fbd8eb8ac28dbe184a2782aed01f8bf138d5cfa075dff35
     keywords:
@@ -428,7 +445,7 @@ entries:
     version: 0.10.0
   - apiVersion: v2
     appVersion: v0.9.9
-    created: "2026-10-29T22:23:46.101126314Z"
+    created: "2026-11-05T04:56:30.767151627Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 3aa91a3d4ebac4a323c50c2045cb66dd8801b659fa01906ae39542d156afdb4c
     keywords:
@@ -445,7 +462,7 @@ entries:
     version: 0.9.9
   - apiVersion: v2
     appVersion: v0.9.8
-    created: "2026-10-29T22:23:46.098870933Z"
+    created: "2026-11-05T04:56:30.764415671Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 82be970f9d9053d509a358745814bac987531a0ac1ab388c992e65a1f3ba4678
     keywords:
@@ -462,7 +479,7 @@ entries:
     version: 0.9.8
   - apiVersion: v2
     appVersion: v0.9.7
-    created: "2026-10-29T22:23:46.096585938Z"
+    created: "2026-11-05T04:56:30.761469894Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: c669f7f3987cfbea6db4c3b0bb5c503a97267b3fa8122382d88884693711f2ec
     keywords:
@@ -479,7 +496,7 @@ entries:
     version: 0.9.7
   - apiVersion: v2
     appVersion: v0.9.6
-    created: "2026-10-29T22:23:46.094215437Z"
+    created: "2026-11-05T04:56:30.756605781Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 44abd8d67d5d23a6ef95e1259c00b723b9fcf86d50bf59a52f099ab2e2691946
     keywords:
@@ -496,7 +513,7 @@ entries:
     version: 0.9.6
   - apiVersion: v2
     appVersion: v0.9.5
-    created: "2026-10-29T22:23:46.091881771Z"
+    created: "2026-11-05T04:56:30.753083864Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: c085db47faba140b83f1b6916060d90e6136e166b27141ccfdcde274ead0b747
     keywords:
@@ -513,7 +530,7 @@ entries:
     version: 0.9.5
   - apiVersion: v2
     appVersion: v0.9.4
-    created: "2026-10-29T22:23:46.088125907Z"
+    created: "2026-11-05T04:56:30.751725128Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 0ccf33bc180cff30e3687c7b76f167643b8f3e4fc187fe7c342dbde42cb73adb
     keywords:
@@ -530,7 +547,7 @@ entries:
     version: 0.9.4
   - apiVersion: v2
     appVersion: v0.9.3
-    created: "2026-10-29T22:23:46.083594435Z"
+    created: "2026-11-05T04:56:30.750398151Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 2fb54db9837cccbddac65fa448254a1fc1d3b8de090d43df0be1019268153321
     keywords:
@@ -547,7 +564,7 @@ entries:
     version: 0.9.3
   - apiVersion: v2
     appVersion: v0.9.2
-    created: "2026-10-29T22:23:46.07968879Z"
+    created: "2026-11-05T04:56:30.748987067Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 25097f17e805cd807695f7ab23926c6306944c1ea86c8d4a41d0414595bfda95
     keywords:
@@ -564,7 +581,7 @@ entries:
     version: 0.9.2
   - apiVersion: v2
     appVersion: v0.9.1
-    created: "2026-10-29T22:23:46.074681133Z"
+    created: "2026-11-05T04:56:30.747642899Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 42438d39c2bde049ccedd421b89000ab401d6e00c718df219804ee6214a3ddaf
     keywords:
@@ -581,7 +598,7 @@ entries:
     version: 0.9.1
   - apiVersion: v2
     appVersion: v0.9.0
-    created: "2026-10-29T22:23:46.071849558Z"
+    created: "2026-11-05T04:56:30.745844164Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 82cf1d77745020de2addf1fbc7c9547514ddf4d76e9c61fd3aa49320bc1616a0
     keywords:
@@ -598,7 +615,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: v0.8.9
-    created: "2026-10-29T22:23:46.069699113Z"
+    created: "2026-11-05T04:56:30.742873312Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 6ee5eb2791dbc9271353432a646fa8c5348360bc6ca48ac527667b16318d403d
     keywords:
@@ -615,7 +632,7 @@ entries:
     version: 0.8.9
   - apiVersion: v2
     appVersion: v0.8.8
-    created: "2026-10-29T22:23:46.067573475Z"
+    created: "2026-11-05T04:56:30.741632505Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 8c3db04d5354352bee5db23fb979e923b95c01b2718b2ae9a40138816c40de99
     keywords:
@@ -632,7 +649,7 @@ entries:
     version: 0.8.8
   - apiVersion: v2
     appVersion: v0.8.7
-    created: "2026-10-29T22:23:46.065145849Z"
+    created: "2026-11-05T04:56:30.740406155Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: b9d7637e63b2ef5c61ada6ac0ae0685e1de398da4aae92df1d56aa4170c8a542
     keywords:
@@ -649,7 +666,7 @@ entries:
     version: 0.8.7
   - apiVersion: v2
     appVersion: v0.8.2
-    created: "2026-10-29T22:23:46.063091626Z"
+    created: "2026-11-05T04:56:30.739159608Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 43c25850cdd02165a46968b38edb4ff951f87db6bbb8ef8bdde6c5b6c269961c
     keywords:
@@ -666,7 +683,7 @@ entries:
     version: 0.8.2
   - apiVersion: v2
     appVersion: v0.7.0
-    created: "2026-10-29T22:23:46.060554388Z"
+    created: "2026-11-05T04:56:30.737881451Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 587df04e2ab25ffef952c60a3fe92fef111db785039fdbd9ba5b6b7c0769417d
     keywords:
@@ -683,7 +700,7 @@ entries:
     version: 0.7.0
   - apiVersion: v2
     appVersion: v0.6.0
-    created: "2026-10-29T22:23:46.057804525Z"
+    created: "2026-11-05T04:56:30.736262782Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 3b0ef7a7068e132ddd2ab14a4739f4609b778e662d548d6e53050be7b608dd68
     keywords:
@@ -700,7 +717,7 @@ entries:
     version: 0.6.0
   - apiVersion: v2
     appVersion: v0.5.2
-    created: "2026-10-29T22:23:46.052107226Z"
+    created: "2026-11-05T04:56:30.733211038Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: d134a16071b1432ae802e63f33a46c591bf7bdbd3d6f965502bc21cc2afef4fa
     keywords:
@@ -717,7 +734,7 @@ entries:
     version: 0.5.2
   - apiVersion: v2
     appVersion: v0.5.1
-    created: "2026-10-29T22:23:46.049345525Z"
+    created: "2026-11-05T04:56:30.7319259Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 08e37216378691ecbd8a31282ba6e4d4bbdef613ad2f91d2004a4e9da9b00b3f
     keywords:
@@ -734,7 +751,7 @@ entries:
     version: 0.5.1
   - apiVersion: v2
     appVersion: v0.5.0
-    created: "2026-10-29T22:23:46.047313796Z"
+    created: "2026-11-05T04:56:30.73065141Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 80fe5f52d1a6407d9895079d9d0eddc6ed2dcaf07c785d25fba832007d1cf06f
     keywords:
@@ -751,7 +768,7 @@ entries:
     version: 0.5.0
   - apiVersion: v2
     appVersion: v0.4.0
-    created: "2026-10-29T22:23:46.045168819Z"
+    created: "2026-11-05T04:56:30.729428146Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: d0df8397b7a1fdec2fe76644f11937c8ba73efaaafd779f026151eb319f2d2f6
     keywords:
@@ -768,7 +785,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: v0.3.0
-    created: "2026-10-29T22:23:46.043190068Z"
+    created: "2026-11-05T04:56:30.728108262Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 4a040e0682bfc5c63bd31f0422ba37043c3acd97ef126c8b9ba185f0673b58ad
     keywords:
@@ -785,7 +802,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: v0.2.0
-    created: "2026-10-29T22:23:46.040901398Z"
+    created: "2026-11-05T04:56:30.726838261Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: e14249ce31f72ca278720554b29a42035082372c89dea4c75d9a4d2747f0dba0
     keywords:
@@ -802,7 +819,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: v0.1.0
-    created: "2026-10-29T22:23:45.941652949Z"
+    created: "2026-11-05T04:56:30.671394657Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 0c13b710db5475342cccfcedc22c85fed079e8d9f5b226451e9396f4245e1266
     keywords:
@@ -819,7 +836,7 @@ entries:
     version: 0.1.0
   - apiVersion: v2
     appVersion: v0.1.0-rc9
-    created: "2026-10-29T22:23:45.939199445Z"
+    created: "2026-11-05T04:56:30.669876204Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 8131a7b2e96fd14ea62e6e5f86ebdd9e1a1a357c67404a69592b66b004cc9887
     keywords:
@@ -836,7 +853,7 @@ entries:
     version: 0.1.0-rc9
   - apiVersion: v2
     appVersion: v0.1.0-rc8
-    created: "2026-10-29T22:23:45.937155037Z"
+    created: "2026-11-05T04:56:30.668614728Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: e1fa1d20f32743622bd4f105475a9714b323dc3edf9ce07ae7d61460532d1bfb
     keywords:
@@ -853,7 +870,7 @@ entries:
     version: 0.1.0-rc8
   - apiVersion: v2
     appVersion: v0.1.0-rc7
-    created: "2026-10-29T22:23:45.935108355Z"
+    created: "2026-11-05T04:56:30.667315994Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 56afb5d0154c6a3068e285a0505d6a96a9141fc1bb6b16f96a3e72305a5c1757
     keywords:
@@ -870,7 +887,7 @@ entries:
     version: 0.1.0-rc7
   - apiVersion: v2
     appVersion: v0.1.0-rc11
-    created: "2026-10-29T22:23:45.933037428Z"
+    created: "2026-11-05T04:56:30.66597984Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 6c964e2d6e8ad94b5eb687cb936eba6986a4d7cafe0ae74faefe73bcc8268168
     keywords:
@@ -887,7 +904,7 @@ entries:
     version: 0.1.0-rc11
   - apiVersion: v2
     appVersion: v0.1.0-rc10
-    created: "2026-10-29T22:23:45.930715649Z"
+    created: "2026-11-05T04:56:30.664607439Z"
     description: DeepInspect AI Governance Platform — full-stack umbrella chart
     digest: 37211ac1c143e1632b03accea3d12be95fc03c81e9bf6ac92cfd56a0e59de4e4
     keywords:
@@ -902,4 +919,4 @@ entries:
     urls:
     - https://deepinspectteam.github.io/charts/deepinspect-0.1.0-rc10.tgz
     version: 0.1.0-rc10
-generated: "2026-10-29T22:23:45.928109228Z"
+generated: "2026-11-05T04:56:30.660597382Z"
